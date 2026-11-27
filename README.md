@@ -1,5 +1,7 @@
 # Sortcraft
 
+[![CI](https://github.com/NebulaStack-prog/Sortcraft/actions/workflows/ci.yml/badge.svg)](https://github.com/NebulaStack-prog/Sortcraft/actions/workflows/ci.yml)
+
 > Sorting Algorithms • Complexity Analysis • Python
 
 **NS-I002 | Olymp | Phase III**
